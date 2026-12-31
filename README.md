@@ -4,6 +4,12 @@ This experiment uses labeled face crops to study visual cues that separate real 
 
 [Open the notebook](experiment.ipynb) · [Get the dataset on Kaggle](https://www.kaggle.com/datasets/xhlulu/140k-real-and-fake-faces)
 
+## Current evaluation · December 31, 2026
+
+The original checkpoint and deployed inference export are available. A verified labeled held-out face corpus was unavailable for this evaluation, so no new face-classification accuracy is reported. **The 99.90% figure is historical validation accuracy, not a held-out test score.**
+
+The next evaluation needs documented train, validation and test provenance for face crops from the intended dataset. General CIFAKE images cannot validate the face domain. Full original training remains incomplete.
+
 ## Experiment record
 
 The original log shows 99.90% validation accuracy at epoch 7. Logging stops during epoch 8, with no held-out test score.
@@ -74,6 +80,6 @@ The notebook writes to `artifacts/synthetic-face-classification/`. Change `OUT` 
 
 The two classes may differ in preprocessing or compression. Evaluate unseen image sources before drawing conclusions about generalization. The output cannot establish identity or prove whether a particular photograph is authentic.
 
-The repository contains code and documentation. Dataset files and trained weights stay local.
+The repository contains code and documentation. Dataset files and trained weights are not distributed in this repository.
 
 **Omar Mohamed Fathy** · [Portfolio](https://omar-m-fathy-portfolio.vercel.app/)
